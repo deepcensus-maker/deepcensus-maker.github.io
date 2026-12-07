@@ -1,8 +1,60 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Deep Census</title>
-<style>body{background:#0e0f12;color:#e8e6e1;font-family:Georgia,serif;max-width:640px;margin:15vh auto;padding:0 20px;line-height:1.6}a{color:#e8d27a}h1{letter-spacing:.08em;text-transform:uppercase}</style></head>
-<body><h1>The Deep Census</h1>
-<p>Short animated stories from a far-future world, catalogued by the Census.</p>
-<p><a href="https://www.youtube.com/@DeepCensus">Watch on YouTube</a> · <a href="privacy.html">Privacy policy</a></p>
-</body></html>
+<meta name="description" content="One world at a time, from the log of the Deep Census. Original sci-fi stories, made with AI.">
+<meta property="og:title" content="The Deep Census">
+<meta property="og:description" content="One world at a time, from the log of the Deep Census.">
+<meta property="og:image" content="https://deepcensus-maker.github.io/img/banner.jpg">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="img/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080a;--ink:#e9e4d8;--dim:#8a8577;--amber:#f2a64a;--line:rgba(242,166,74,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:"IBM Plex Mono",ui-monospace,monospace;min-height:100vh;display:flex;flex-direction:column;align-items:center;overflow-x:hidden}
+.hero{position:relative;width:100%;height:260px;background:url(img/banner.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(7,8,10,0) 35%,var(--bg) 100%)}
+main{position:relative;width:100%;max-width:460px;padding:0 22px 48px;margin-top:-84px;z-index:1;text-align:center}
+.avatar{width:132px;height:132px;border-radius:50%;border:2px solid var(--line);box-shadow:0 0 38px rgba(242,166,74,.22);display:block;margin:0 auto}
+h1{font-family:"Archivo",sans-serif;font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(26px,7vw,34px);margin:22px 0 10px;line-height:1.05}
+.tag{color:var(--dim);font-size:13px;line-height:1.7;margin-bottom:30px}
+.tag b{color:var(--ink);font-weight:400}
+.log{font-size:11px;letter-spacing:.22em;color:var(--amber);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.log::before,.log::after{content:"";flex:1;height:1px;background:var(--line)}
+nav{display:flex;flex-direction:column;gap:12px}
+nav a{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border:1px solid rgba(233,228,216,.14);background:rgba(233,228,216,.025);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;transition:border-color .25s,background .25s,transform .25s}
+nav a span{color:var(--dim);font-weight:400;font-size:12px;letter-spacing:.08em;text-transform:none}
+nav a .n{color:var(--amber);font-weight:400;margin-right:14px}
+nav a:hover,nav a:focus-visible{border-color:var(--amber);background:rgba(242,166,74,.07);transform:translateY(-1px);outline:none}
+nav a .l{display:flex;align-items:center}
+footer{margin-top:40px;font-size:11px;color:var(--dim);letter-spacing:.08em;line-height:2}
+footer a{color:var(--dim)}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber);margin-right:8px;vertical-align:middle;animation:p 3.2s ease-in-out infinite}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}nav a{transition:none}}
+</style>
+</head>
+<body>
+<div class="hero" role="img" aria-label="Threads of light in the dark"></div>
+<main>
+<img class="avatar" src="img/avatar.jpg" alt="The Deep Census" width="132" height="132">
+<h1>The Deep Census</h1>
+<p class="tag">One world at a time, from the log of the Deep Census.<br><b>It counts. It never interferes.</b></p>
+<div class="log"><span><span class="dot"></span>Entries</span></div>
+<nav>
+<a href="https://www.youtube.com/@deepcensus"><span class="l"><span class="n">01</span>YouTube</span><span>@deepcensus</span></a>
+<a href="https://www.tiktok.com/@the.deep.census"><span class="l"><span class="n">02</span>TikTok</span><span>@the.deep.census</span></a>
+<a href="https://www.instagram.com/deepcensus/"><span class="l"><span class="n">03</span>Instagram</span><span>@deepcensus</span></a>
+<a href="https://www.facebook.com/DeepCensus"><span class="l"><span class="n">04</span>Facebook</span><span>/DeepCensus</span></a>
+<a href="https://x.com/DeepCensus"><span class="l"><span class="n">05</span>X</span><span>@DeepCensus</span></a>
+</nav>
+<footer>Original sci-fi stories, made with AI.<br><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></footer>
+</main>
+</body>
+</html>
